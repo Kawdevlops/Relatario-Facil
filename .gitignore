@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+dist/
+build/
+
+saidas/
+*.pdf / .xlsx
+
+dados/*.xlsx
+dados/*.csv
